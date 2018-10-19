@@ -1,1 +1,0 @@
-We'll keep track of the specifications for the app here, using a BDD style.
